@@ -20,7 +20,7 @@
     "@openai/codex": "0.147.0",
     "cheerio": "^1.2.0",
     "colors": "^1.4.0",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "gray-matter": "^4.0.3",
     "puppeteer-core": "^24.42.0"
   },
